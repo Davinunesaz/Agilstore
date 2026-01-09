@@ -1,0 +1,9 @@
+[
+  {
+    "id": 1,
+    "nome": "celular",
+    "categoria": "tecnologia",
+    "quantidade": 5,
+    "preco": 1000
+  }
+]
